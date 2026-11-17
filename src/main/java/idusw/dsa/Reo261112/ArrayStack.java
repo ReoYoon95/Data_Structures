@@ -47,5 +47,6 @@ public class ArrayStack<E> implements StackInterface<E> {
         while (!isEmpty()) {
             pop();
         }
+        topIndex = -1;
     }
 }
