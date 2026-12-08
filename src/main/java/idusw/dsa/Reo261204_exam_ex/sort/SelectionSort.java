@@ -1,6 +1,6 @@
 package idusw.dsa.Reo261204_exam_ex.sort;
 
-import idusw.dsa200412345.MyArrayList;
+import idusw.dsa.Reo261029middleTest.MyArrayList;
 
 public class SelectionSort { // MyArrayList 클래스 상속
 
